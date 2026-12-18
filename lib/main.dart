@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'views/matakuliah_view.dart';
+import 'package:get/get.dart';
+import 'views/homescreen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -10,9 +11,12 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'App Akademik',
-      home: MatakuliahView(),
+    return GetMaterialApp(
+      title: 'Mahasiswa App',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      home: HomeScreen(),
     );
   }
 }
